@@ -121,4 +121,67 @@ button:hover {
 button:active {
     background-color: #051424;
 }
+button.toggle-button {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    background-color: #05142425;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 1000;
+}
+button.toggle-button:hover {
+    background-color: #384f68;
+}
+button.toggle-button:active {
+    background-color: #051424;
+}
+button.toggle-button:focus {
+    outline: none;
+}
+button.toggle-button {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    background-color: #05142425;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 1000;
+}
+button.toggle-button:hover {
+    background-color: #384f68;
+}
+button.toggle-button:active {
+    background-color: #051424;
+}
+button.toggle-button:focus {
+    outline: none;
+}
+button.toggle-button {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    background-color: #05142425;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 1000;
+}
+button.toggle-button:hover {
+    background-color: #384f68;
+}
+button.toggle-button:active {
+    background-color: #051424;
+}
+
+
+
 
