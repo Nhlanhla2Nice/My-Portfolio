@@ -1,0 +1,124 @@
+.header{
+    text-align: center;
+    padding: 20px;
+     background-color: #cacac5;
+    box-shadow: black 0px 0px 10px;
+}
+
+.list{
+    display: inline;
+    margin-right: 20px;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.profile-pic{
+    width: 20%;
+    height: auto;
+    box-shadow: black 0px 0px 10px;
+    display: block;
+    margin: 10px auto;
+    size: 100px;
+    align-items: right;
+}
+
+li a{
+    text-decoration: none;
+    color: black;
+}
+.tagline{
+    font-style: italic;
+    color: #555;
+}
+
+#about, #projects, #skills, #contact {
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    background-color: #cacac5;
+    box-shadow: black 0px 1px 10px;
+    transition: transform 0.3s ease;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #cacac5;
+    box-shadow: black 0px 0px 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 20px;
+    
+}
+
+a {
+    text-decoration: none;
+}   
+
+a:hover {
+    text-decoration: underline;
+}
+
+#about:hover, #projects:hover, #skills:hover, #contact:hover {
+    transform: scale(1.02);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    background-color: #cacac5;
+    box-shadow: black 0px 1px 10px;
+    transition: transform 0.3s ease;
+    margin-bottom: 20px;
+
+}
+
+body{
+    transition: background-color 0.3s, color 0.3s;
+    background-color: #ffffff;        
+    color: #333333;
+    font-family: Arial, sans-serif;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+form input, form textarea {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+button {
+    padding: 10px;
+    background-color: #05142425;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+button:hover {
+    background-color: #384f68;
+}
+
+button:active {
+    background-color: #051424;
+}
+
