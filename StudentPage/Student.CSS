@@ -1,0 +1,451 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #0c0c0cc6 0%,
+    #0638b4 15%,
+    #0f86d5 35%,
+    #1eb9fb 50%,
+    #03a3fa 70%,
+    #4c03b9 85%,
+    #46047d 100%
+  );
+  min-height: 100vh;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  color: white;
+  text-align: center;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: rgba(0, 0, 0, 0.3);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-icon svg {
+  width: 40px;
+  height: 40px;
+}
+
+.logo-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: white;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px; 
+  list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.image-row {
+  display: flex;
+  justify-content: center;      
+  align-items: flex-start;      
+  gap: 30px;
+  flex-wrap: nowrap;            
+  margin: 60px auto;
+  padding: 20px;
+  max-width: 960px;             
+}
+
+.image-box {
+  flex: 1 1 280px;              
+  max-width: 280px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  box-sizing: border-box;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  cursor: pointer;
+}
+
+.image-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+.image-box img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-sizing: border-box;
+}
+
+.image-box figcaption {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  color: #ffffff;
+  font-weight: 600;
+  text-shadow: 0 0 5px rgba(0, 0, 0, 0.6);
+}
+
+@media (max-width: 900px) {
+  .image-row {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .image-box {
+    flex: 1 1 45%;
+    max-width: none;
+  }
+}
+
+@media (max-width: 500px) {
+  .image-box {
+    flex: 1 1 100%;
+  }
+}
+
+
+.moving-blocks {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;       
+  overflow: hidden;
+  z-index: 0;                  
+}
+
+.moving-blocks .block {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;          
+  animation: floatUp 12s ease-in-out infinite;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(110vh) scale(0.5);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-10vh) scale(1.2);
+    opacity: 0;
+  }
+}
+
+
+.student-info-section {
+  padding: 60px 30px;
+  text-align: center;
+  color: white;
+}
+
+
+.info-subtext {
+  font-size: 16px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+
+#searchInput {
+  width: 100%;
+  max-width: 480px;
+  padding: 12px 18px;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  color: white;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  margin-bottom: 30px;
+  backdrop-filter: blur(10px);
+}
+
+#searchInput::placeholder {
+  color: #aaa;
+}
+
+
+.student-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 10px;
+}
+
+
+.student-card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: left;
+  backdrop-filter: blur(12px);
+  transition: transform 0.3s ease, background 0.3s ease;
+  color: white;
+}
+
+.student-card:hover {
+  transform: scale(1.03);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.student-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.student-card p {
+  font-size: 14px;
+  margin: 4px 0;
+  color: #ddd;
+}
+
+.upload-section {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: white;
+}
+
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.upload-form input,
+.upload-form select,
+.upload-form button {
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+}
+
+.upload-form input,
+.upload-form select {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.upload-form input::placeholder {
+  color: #ddd;
+}
+
+.upload-form button {
+  background-color: #6a11cb;
+  background-image: linear-gradient(to right, #2575fc, #6a11cb);
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.upload-form button:hover {
+  background-image: linear-gradient(to right, #1d4ed8, #6d28d9);
+}
+.doc-section {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  color: white;
+}
+
+.doc-box {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  margin-top: 20px;
+  border-left: 4px solid #6a11cb;
+  border-radius: 10px;
+}
+
+.doc-box h3 {
+  margin-top: 0;
+  color: #dcdcff;
+}
+
+.doc-box ul {
+  list-style-type: disc;
+  margin-left: 20px;
+}
+
+audio {
+  display: block;
+  margin-top: 10px;
+  width: 100%;
+  border-radius: 10px;
+}
+.page-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #ffffff;
+  margin-top: 30px;
+}
+
+.search-box {
+  text-align: center;
+  margin: 20px auto;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 60%;
+  max-width: 400px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.doc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.doc-card {
+  background-color: rgba(255, 255, 255, 0.07);
+  border-radius: 15px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease;
+}
+
+.doc-card:hover {
+  transform: scale(1.03);
+}
+
+.doc-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #dcdcff;
+  text-decoration: underline;
+}
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.course-card {
+  background-color: rgba(255, 255, 255, 0.07);
+  border-radius: 20px;
+  padding: 20px;
+  color: white;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  backdrop-filter: blur(10px);
+  transition: transform 0.2s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+}
+
+.course-card h3 {
+  margin-bottom: 10px;
+  color: #ffffff;
+  font-size: 1.3rem;
+}
+
+.course-card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #c0c0ff;
+  text-decoration: underline;
+}
+.results-table {
+  max-width: 900px;
+  margin: 30px auto;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: rgba(255, 255, 255, 0.07);
+  border-radius: 16px;
+  overflow: hidden;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  backdrop-filter: blur(10px);
+}
+
+table th, table td {
+  padding: 15px 20px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+table th {
+  background-color: rgba(0, 0, 50, 0.3);
+  font-weight: bold;
+  color: #c0cfff;
+}
+
+table tr:last-child td {
+  border-bottom: none;
+}
+
+@media (max-width: 600px) {
+  table th, table td {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+}
