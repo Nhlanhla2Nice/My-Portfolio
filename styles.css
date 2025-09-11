@@ -181,3 +181,14 @@ button.toggle-button:hover {
 button.toggle-button:active {
     background-color: #051424;
 }
+.project{
+    text-decoration: none;
+    color: black;
+}
+.project:hover{
+    transform: scale(1.02);
+}
+a.project{
+    text-decoration: none;
+    color: black;
+}
